@@ -1,0 +1,11 @@
+fastapi>=0.115
+uvicorn>=0.32
+sse-starlette>=2.1
+pydantic>=2.0
+openai>=1.50
+python-multipart>=0.0.9
+playwright>=1.48
+
+# Voice transcription is optional and not imported by the API process.
+# Install it into the interpreter named by ARIA_WHISPER_PYTHON (or this venv):
+#   pip install faster-whisper
